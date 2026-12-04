@@ -27,7 +27,7 @@ const FILTERS = [
 ];
 
 export default function Packages() {
-    const [params] = useSearchParams();
+    const [params, setParams] = useSearchParams();
     const initial = params.get("tag");
     const tag = FILTERS.some((f) => f.key === initial) ? initial : "All";
     const [selected, setSelected] = useState([]);
@@ -73,7 +73,7 @@ export default function Packages() {
                                     <button
                                         key={f.id}
                                         data-testid={`filter-${f.id}-btn`}
-                                        onClick={() => window.history.replaceState(null, "", f.key === "All" ? "/packages" : `/packages?tag=${f.key}`)}
+                                        onClick={() => setParams(f.key === "All" ? {} : { tag: f.key }, { replace: true })}
                                         className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] transition-all ${
                                             tag === f.key
                                                 ? "bg-brass text-forest"
