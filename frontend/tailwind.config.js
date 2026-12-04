@@ -11,6 +11,7 @@ module.exports = {
             fontFamily: {
                 sans: ['"Plus Jakarta Sans"', '-apple-system', 'sans-serif'],
                 display: ['Fraunces', 'Georgia', 'serif'],
+                editorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
                 mono: ['"JetBrains Mono"', 'monospace'],
             },
             borderRadius: {

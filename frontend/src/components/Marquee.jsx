@@ -12,7 +12,7 @@ function Row({ hidden }) {
         <div aria-hidden={hidden || undefined} className="flex shrink-0 items-center">
             {ITEMS.map((item) => (
                 <span key={item} className="flex items-center">
-                    <span className="whitespace-nowrap px-7 font-display text-lg italic text-forest/80 sm:text-xl">
+                    <span className="whitespace-nowrap px-7 font-editorial text-xl font-medium tracking-[0.04em] text-forest/85 sm:text-2xl">
                         {item}
                     </span>
                     <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brass" />

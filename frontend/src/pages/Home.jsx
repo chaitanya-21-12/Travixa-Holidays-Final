@@ -104,39 +104,49 @@ function Hero() {
     );
 }
 
+function ChapterEyebrow({ chapter, label }) {
+    return (
+        <div className="flex items-center gap-4">
+            <span className="font-display text-sm italic text-brass">{chapter}</span>
+            <span className="h-px w-10 bg-forest/20" aria-hidden="true" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-pine/80">{label}</span>
+        </div>
+    );
+}
+
 function Featured() {
     const { data, isLoading } = useQuery({ queryKey: ["packages", "All"], queryFn: () => fetchPackages("All") });
-    const list = (data || []).filter((p) => p.featured).slice(0, 3);
+    const list = (data || []).filter((p) => p.featured).slice(0, 4);
 
     return (
-        <section className="py-16 sm:py-24 lg:py-32" data-testid="featured-section">
+        <section className="py-16 sm:py-24 lg:py-28" data-testid="featured-section">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
                 <div className="flex flex-wrap items-end justify-between gap-6">
                     <Reveal>
-                        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-brass">Signature Rajasthan</p>
-                        <h2 className="mt-3 font-display text-3xl font-light tracking-tight text-forest sm:text-4xl lg:text-5xl">
-                            Start with the <em className="text-brass">greats</em>
+                        <ChapterEyebrow chapter="Chapter 01" label="Choose Your Window" />
+                        <h2 className="mt-4 font-display text-4xl font-light tracking-tight text-forest sm:text-5xl">
+                            Where to <em className="text-brass">next?</em>
                         </h2>
                     </Reveal>
                     <Reveal delay={0.1}>
                         <Link
                             to="/packages"
                             data-testid="home-view-all-packages-btn"
-                            className="group flex items-center gap-2 text-sm font-semibold text-forest transition-colors hover:text-brass"
+                            className="group inline-flex items-center gap-2.5 rounded-full border border-forest/20 bg-sand/70 px-5 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-forest transition-all hover:border-brass hover:bg-brass"
                         >
-                            View all destinations
-                            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                            View all packages
+                            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                         </Link>
                     </Reveal>
                 </div>
 
-                <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {isLoading
-                        ? Array.from({ length: 3 }).map((_, i) => (
+                        ? Array.from({ length: 4 }).map((_, i) => (
                               <div key={i} className="aspect-[4/5] animate-pulse rounded-[1.6rem] bg-sand" />
                           ))
                         : list.map((p, i) => (
-                              <Reveal key={p.id} delay={i * 0.1} className="h-full">
+                              <Reveal key={p.id} delay={i * 0.08} className="h-full">
                                   <PackageCard p={p} index={i} />
                               </Reveal>
                           ))}
@@ -172,8 +182,8 @@ function Inside() {
                 </Reveal>
                 <div className="order-1 lg:order-2 lg:col-span-7 lg:pl-6">
                     <Reveal>
-                        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-brass">Why Travixa</p>
-                        <h2 className="mt-3 max-w-lg font-display text-3xl font-light leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
+                        <ChapterEyebrow chapter="Chapter 02" label="Why Travixa" />
+                        <h2 className="mt-4 max-w-lg font-display text-3xl font-light leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
                             Rajasthan, <em className="text-brass">edited</em> with care.
                         </h2>
                         <p className="mt-5 max-w-md text-sm leading-relaxed text-pine sm:text-base">
@@ -217,9 +227,9 @@ function DestinationBento() {
         <section className="py-16 sm:py-24 lg:py-32" data-testid="destination-bento">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
                 <Reveal>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-brass">Where to next</p>
-                    <h2 className="mt-3 max-w-xl font-display text-3xl font-light tracking-tight text-forest sm:text-4xl lg:text-5xl">
-                        One state, fifty stories
+                    <ChapterEyebrow chapter="Chapter 03" label="Signature Circuits" />
+                    <h2 className="mt-4 max-w-xl font-display text-3xl font-light tracking-tight text-forest sm:text-4xl lg:text-5xl">
+                        One state, <em className="text-brass">fifty stories</em>
                     </h2>
                 </Reveal>
                 <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-12 md:grid-rows-[230px_230px_260px]">
@@ -268,12 +278,12 @@ function CircuitSection() {
         setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
 
     return (
-        <section className="border-y border-forest/10 bg-forest py-16 sm:py-24 lg:py-32" data-testid="circuit-section">
+        <section className="border-y border-forest/10 bg-moss py-16 sm:py-24 lg:py-32" data-testid="circuit-section">
             <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:px-12">
                 <div className="lg:col-span-5">
                     <Reveal>
-                        <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-brass">Tour Builder</p>
-                        <h2 className="mt-3 font-display text-3xl font-light leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
+                        <ChapterEyebrow chapter="Chapter 04" label="Tour Builder" />
+                        <h2 className="mt-4 font-display text-3xl font-light leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
                             Stitch your own <em className="text-brass">Rajasthan journey.</em>
                         </h2>
                         <p className="mt-5 max-w-md text-sm leading-relaxed text-pine sm:text-base">
