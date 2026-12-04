@@ -1,0 +1,27 @@
+# Travixa Holidays
+
+> Bespoke Rajasthan travel — forts, dunes, tigers and painted havelis — custom trips for families, couples and small groups, built around your dates. One state, planned deeply.
+
+Travixa Holidays is a Rajasthan-only travel company. We design private, custom trips across 15 destinations — Jaipur, Udaipur, Jodhpur, Jaisalmer, Bikaner, Pushkar, Ajmer, Mount Abu, Ranthambore, Bharatpur, Shekhawati, Jawai and more. There is no booking engine and no published rates; every enquiry is planned personally on WhatsApp and every quote is built fresh for the traveller's dates, group size and hotel preference. Routes, drive times and nights at each stop are confirmed by the operations team before any commitment.
+
+## What the site offers
+
+- Destination guides for 50 Rajasthan destinations — key sightseeing, bookable activities and experiences, suggested stay length and best time to visit
+- Interest-based browsing: Heritage, Desert, Wildlife, Nature, Religious, Adventure, Rural, Food, Craft, Birding, Family, Couple and Weekend filters
+- A trip planner to combine destinations into multi-stop journeys, with routes and drive times verified by the operations team on enquiry
+- Enquiry-first planning via WhatsApp — no online payments, no canned itineraries
+
+## Key pages
+
+- / — Home: video hero, signature destinations, why Travixa, trip planner
+- /packages — All 50 Rajasthan destinations with interest filters
+- /packages/{id} — Individual destination guides (e.g. /packages/jaipur, /packages/jaisalmer)
+- /about — Company philosophy and approach
+- /contact — WhatsApp, enquiry form and FAQs
+
+## Contact
+
+WhatsApp / Phone: +91 70230 99004
+Email: travel@travixaholidays.in
+Address: 61, Jai Dadi Nagar Vistar, Kalwar Road, Jaipur 302012, India
+Instagram: https://instagram.com/travixxaholidays

@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 40 33% 96%;
+        --foreground: 155 22% 15%;
+        --card: 40 40% 99%;
+        --card-foreground: 155 22% 15%;
+        --popover: 40 40% 99%;
+        --popover-foreground: 155 22% 15%;
+        --primary: 39 50% 56%;
+        --primary-foreground: 40 33% 96%;
+        --secondary: 38 35% 92%;
+        --secondary-foreground: 155 22% 15%;
+        --muted: 38 35% 92%;
+        --muted-foreground: 152 14% 42%;
+        --accent: 38 35% 92%;
+        --accent-foreground: 155 22% 15%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 36 20% 86%;
+        --input: 36 20% 86%;
+        --ring: 39 50% 56%;
+        --chart-1: 39 50% 56%;
+        --chart-2: 152 18% 35%;
+        --chart-3: 45 60% 60%;
+        --chart-4: 158 30% 40%;
+        --chart-5: 45 30% 70%;
+        --radius: 0.75rem;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-cream text-inklight font-sans antialiased;
+    }
+
+    ::selection {
+        background: #c5a059;
+        color: #1e2f27;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #f4f1ea;
+}
+::-webkit-scrollbar-thumb {
+    background: #cfc5b3;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #c5a059;
+}
+
+/* hide scrollbar for horizontal scroll strips */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* lenis smooth-scroll base */
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+/* film grain overlay */
+.grain-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* signature arch frame for photography */
+.arch-frame {
+    border-radius: 12rem 12rem 1.25rem 1.25rem;
+}
+@media (max-width: 640px) {
+    .arch-frame {
+        border-radius: 7rem 7rem 1rem 1rem;
+    }
+}
+
+@keyframes floaty {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+.animate-floaty {
+    animation: floaty 5.5s ease-in-out infinite;
+}
+
+@keyframes scrollcue {
+    0% {
+        transform: scaleY(0);
+        transform-origin: top;
+    }
+    45% {
+        transform: scaleY(1);
+        transform-origin: top;
+    }
+    55% {
+        transform: scaleY(1);
+        transform-origin: bottom;
+    }
+    100% {
+        transform: scaleY(0);
+        transform-origin: bottom;
+    }
+}
+.animate-scrollcue {
+    animation: scrollcue 2.2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.text-balance {
+    text-wrap: balance;
+}
