@@ -9,6 +9,7 @@ import PackageDetail from "./pages/PackageDetail";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import CarRental from "./pages/CarRental";
+import CarDetail from "./pages/CarDetail";
 import { Component } from "react";
 
 class ErrorBoundary extends Component {
@@ -77,6 +78,7 @@ function App() {
                         <Route path="/packages/:id" element={<PackageDetail />} />
                         <Route path="/about" element={<About />} />
                         <Route path="/car-rental" element={<CarRental />} />
+                        <Route path="/car-rental/:id" element={<CarDetail />} />
                         <Route path="/contact" element={<Contact />} />
                         <Route path="*" element={<Home />} />
                     </Routes>

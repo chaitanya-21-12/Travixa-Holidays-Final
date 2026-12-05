@@ -13,9 +13,12 @@ import Seo from "../components/Seo";
 import { fetchPackages } from "../lib/api";
 import { waLink } from "../lib/site";
 
+import jaisalmerHeroImg from "../assets/destinations/36435933.jpg";
+import udaipurLakeImg from "../assets/destinations/7195782.jpg";
+
 const HERO_VIDEO = "https://videos.pexels.com/video-files/18983875/18983875-hd_1920_1080_25fps.mp4";
 const HERO_VIDEO_ALT = "https://videos.pexels.com/video-files/15952967/15952967-hd_1920_1080_30fps.mp4";
-const HERO_POSTER = "https://images.pexels.com/photos/36435933/pexels-photo-36435933.jpeg?auto=compress&cs=tinysrgb&w=1600";
+const HERO_POSTER = jaisalmerHeroImg;
 
 const PILLARS = [
     { n: "01", t: "Rajasthan-only, deeply local", d: "15 destinations — from Amber to Jawai — planned by people who drive these roads." },
@@ -164,7 +167,8 @@ function Inside() {
                     <div className="relative ml-auto max-w-md">
                         <div className="arch-frame relative overflow-hidden border border-forest/10">
                             <img
-                                src="https://images.pexels.com/photos/7195782/pexels-photo-7195782.jpeg?auto=compress&cs=tinysrgb&w=940"
+                                src={udaipurLakeImg}
+                                alt="Lake Pichola and the City Palace at Udaipur"
                                 alt="Lake Pichola and the City Palace at Udaipur"
                                 loading="lazy"
                                 className="h-[420px] w-full object-cover sm:h-[520px]"
@@ -172,7 +176,8 @@ function Inside() {
                         </div>
                         <div className="absolute -bottom-8 -left-8 hidden w-44 overflow-hidden rounded-2xl border border-brass/30 shadow-2xl sm:block">
                             <img
-                                src="https://images.pexels.com/photos/36435933/pexels-photo-36435933.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                src={jaisalmerHeroImg}
+                                alt="The golden fort of Jaisalmer"
                                 alt="The golden fort of Jaisalmer"
                                 loading="lazy"
                                 className="h-56 w-full object-cover"
@@ -316,7 +321,8 @@ function Spotlight() {
         <section ref={ref} data-testid="spotlight-section" className="relative h-[68vh] overflow-hidden sm:h-[76vh]">
             <motion.img
                 style={{ y }}
-                src="https://images.pexels.com/photos/36435933/pexels-photo-36435933.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                src={jaisalmerHeroImg}
+                alt="The golden fort of Jaisalmer above the desert"
                 alt="The golden fort of Jaisalmer above the desert"
                 loading="lazy"
                 className="absolute -top-[12%] left-0 h-[124%] w-full object-cover"
@@ -384,7 +390,7 @@ export default function Home() {
             <Seo
                 title="Travixa Holidays — Bespoke Rajasthan Tours & Custom Trips"
                 description="Forts, dunes, tigers & painted havelis across 15 Rajasthan destinations. Custom trips for families, couples & small groups, planned on WhatsApp."
-                ogImage="https://images.pexels.com/photos/36435933/pexels-photo-36435933.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                ogImage={jaisalmerHeroImg}
             />
             <Hero />
             <Marquee />

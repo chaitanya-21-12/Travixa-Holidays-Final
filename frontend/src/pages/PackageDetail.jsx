@@ -123,13 +123,34 @@ export default function PackageDetail() {
                             </section>
 
                             <section className="mt-14" data-testid="detail-highlights">
-                                <h2 className="font-display text-2xl font-light tracking-tight text-forest sm:text-3xl">Key sightseeing</h2>
+                                <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-brass">Places &amp; Heritage</p>
+                                <h2 className="mt-2 font-display text-2xl font-light tracking-tight text-forest sm:text-3xl">
+                                    Places you'll visit &amp; their history
+                                </h2>
                                 <div className="mt-6">
-                                    {pkg.attractions.map((h, i) => (
-                                        <Reveal key={h} delay={i * 0.04}>
-                                            <div className="flex items-baseline gap-5 border-t border-forest/10 py-4 last:border-b">
-                                                <span className="font-mono text-xs text-brass">{String(i + 1).padStart(2, "0")}</span>
-                                                <p className="text-base text-pine/90">{h}</p>
+                                    {(pkg.attraction_details || pkg.attractions.map((name) => ({ name }))).map((item, i) => (
+                                        <Reveal key={item.name} delay={i * 0.04}>
+                                            <div className="flex items-start gap-4 border-t border-forest/10 py-5 last:border-b sm:gap-6">
+                                                <span className="mt-1 shrink-0 font-mono text-xs text-brass">
+                                                    {String(i + 1).padStart(2, "0")}
+                                                </span>
+                                                <div className="min-w-0 flex-1">
+                                                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                                                        <h3 className="font-display text-lg font-medium text-forest sm:text-xl">
+                                                            {item.name}
+                                                        </h3>
+                                                        {item.era && (
+                                                            <span className="rounded-full border border-brass/30 bg-sand px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-pine">
+                                                                {item.era}
+                                                            </span>
+                                                        )}
+                                                    </div>
+                                                    {item.history && (
+                                                        <p className="mt-2 text-sm leading-relaxed text-pine">
+                                                            {item.history}
+                                                        </p>
+                                                    )}
+                                                </div>
                                             </div>
                                         </Reveal>
                                     ))}

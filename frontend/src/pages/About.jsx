@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import jodhpurAboutImg from "../assets/destinations/797824.jpg";
 import Marquee from "../components/Marquee";
 import Seo from "../components/Seo";
 import { Reveal } from "../components/Reveal";
@@ -51,7 +52,8 @@ export default function About() {
                                 <div className="absolute -right-4 top-8 h-full w-full rounded-[12rem_12rem_1.25rem_1.25rem] border border-brass/30" aria-hidden="true" />
                                 <div className="arch-frame relative overflow-hidden border border-forest/10">
                                     <img
-                                        src="https://images.pexels.com/photos/797824/pexels-photo-797824.jpeg?auto=compress&cs=tinysrgb&w=940"
+                                        src={jodhpurAboutImg}
+                                        alt="The blue lanes of Jodhpur below Mehrangarh"
                                         alt="The blue lanes of Jodhpur below Mehrangarh"
                                         loading="lazy"
                                         className="h-[460px] w-full object-cover sm:h-[560px]"
