@@ -83,7 +83,17 @@ export default function Footer() {
 
                 <div className="mt-14 flex flex-col justify-between gap-3 border-t border-forest/10 pt-6 font-mono text-[11px] uppercase tracking-[0.25em] text-pine/50 sm:flex-row">
                     <span data-testid="footer-copyright">© {year} Travixa Holidays</span>
-                    <span>{BRAND.tagline}</span>
+                    <span>
+                        {BRAND.tagline} · Crafted by{" "}
+                        <a
+                            href="https://chaitanya-portfolio-one.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline decoration-forest/20 underline-offset-4 transition-colors hover:text-brass hover:decoration-brass"
+                        >
+                            @Chaitanya Aggarwal
+                        </a>
+                    </span>
                 </div>
             </div>
         </footer>
