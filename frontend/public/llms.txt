@@ -1,23 +1,27 @@
-# Travixa Holidays
+# Travixa Holidays (Travixxa Holidays)
 
-> Bespoke Rajasthan travel — forts, dunes, tigers and painted havelis — custom trips for families, couples and small groups, built around your dates. One state, planned deeply.
+> Bespoke Rajasthan travel — forts, dunes, tigers and painted havelis — custom trips and chauffeur-driven car rentals for families, couples and small groups, built around your dates. One state, planned deeply.
 
-Travixa Holidays is a Rajasthan-only travel company. We design private, custom trips across 15 destinations — Jaipur, Udaipur, Jodhpur, Jaisalmer, Bikaner, Pushkar, Ajmer, Mount Abu, Ranthambore, Bharatpur, Shekhawati, Jawai and more. There is no booking engine and no published rates; every enquiry is planned personally on WhatsApp and every quote is built fresh for the traveller's dates, group size and hotel preference. Routes, drive times and nights at each stop are confirmed by the operations team before any commitment.
+Website: https://www.travixaholidays.in/
+
+Travixa Holidays (also known on Instagram as @travixxaholidays / Travixxa Holidays) is a Jaipur-based, Rajasthan-only travel company. We design private, custom trips across 15 destinations — Jaipur, Udaipur, Jodhpur, Jaisalmer, Bikaner, Pushkar, Ajmer, Mount Abu, Ranthambore, Bharatpur, Alwar, Shekhawati, Jawai, Bundi, Kumbhalgarh and Karauli — along with chauffeur-driven car rentals across Rajasthan. There is no booking engine and no published package rates; every enquiry is planned personally on WhatsApp and every quote is built fresh for the traveller's dates, group size and hotel preference.
 
 ## What the site offers
 
-- Destination guides for 50 Rajasthan destinations — key sightseeing, bookable activities and experiences, suggested stay length and best time to visit
-- Interest-based browsing: Heritage, Desert, Wildlife, Nature, Religious, Adventure, Rural, Food, Craft, Birding, Family, Couple and Weekend filters
+- Destination guides with place-by-place heritage & history for 15 Rajasthan destinations — key sightseeing, bookable activities and experiences, suggested stay length and best time to visit
 - A trip planner to combine destinations into multi-stop journeys, with routes and drive times verified by the operations team on enquiry
+- Chauffeur-driven Rajasthan car rentals (Hatchback, Sedan, SUV, Innova Crysta, Tempo Traveller, Luxury) with transparent per-km indicative pricing
 - Enquiry-first planning via WhatsApp — no online payments, no canned itineraries
 
 ## Key pages
 
-- / — Home: video hero, signature destinations, why Travixa, trip planner
-- /packages — All 50 Rajasthan destinations with interest filters
-- /packages/{id} — Individual destination guides (e.g. /packages/jaipur, /packages/jaisalmer)
-- /about — Company philosophy and approach
-- /contact — WhatsApp, enquiry form and FAQs
+- https://www.travixaholidays.in/ — Home: video hero, signature destinations, why Travixa, trip planner
+- https://www.travixaholidays.in/packages — All 15 Rajasthan destinations & trip builder
+- https://www.travixaholidays.in/packages/{id} — Individual destination guides with sightseeing history (e.g. /packages/jaipur, /packages/jaisalmer)
+- https://www.travixaholidays.in/car-rental — Rajasthan fleet overview
+- https://www.travixaholidays.in/car-rental/{id} — Dedicated vehicle details & route enquiry (e.g. /car-rental/crysta, /car-rental/tempo)
+- https://www.travixaholidays.in/about — Company philosophy and approach
+- https://www.travixaholidays.in/contact — WhatsApp, enquiry form and FAQs
 
 ## Contact
 
