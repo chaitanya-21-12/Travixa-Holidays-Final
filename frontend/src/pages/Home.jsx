@@ -36,6 +36,12 @@ function Hero() {
     return (
         <section ref={ref} data-testid="hero-section" className="relative flex min-h-screen flex-col justify-center overflow-hidden">
             <motion.div style={{ y }} className="absolute inset-0 -bottom-40">
+                <img
+                    src={HERO_POSTER}
+                    alt="Royal Rajasthan — Thar Desert & Heritage Tours by Travixa Holidays"
+                    className="h-full w-full object-cover"
+                    fetchPriority="high"
+                />
                 <motion.video
                     initial={{ scale: 1.08 }}
                     animate={{ scale: 1 }}
@@ -45,7 +51,7 @@ function Hero() {
                     loop
                     playsInline
                     poster={HERO_POSTER}
-                    className="h-full w-full object-cover"
+                    className="absolute inset-0 h-full w-full object-cover"
                     data-testid="hero-video"
                 >
                     <source src={HERO_VIDEO} type="video/mp4" />
