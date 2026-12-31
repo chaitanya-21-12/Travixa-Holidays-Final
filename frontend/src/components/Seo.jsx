@@ -2,7 +2,10 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const SITE_URL = "https://www.travixaholidays.in";
+const HOME_URL = `${SITE_URL}/`;
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-cover.jpg`;
+const INDEX_ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1";
+const NOINDEX_ROBOTS = "noindex, follow";
 
 function setMeta(attr, key, content) {
     let el = document.head.querySelector(`meta[${attr}="${key}"]`);
@@ -35,13 +38,15 @@ export default function Seo({ title, description, ogImage }) {
     const { pathname } = useLocation();
 
     useEffect(() => {
-        const canonicalUrl = `${SITE_URL}${pathname === "/" ? "/" : pathname}`;
+        const isHome = pathname === "/";
+        const canonicalUrl = isHome ? HOME_URL : `${SITE_URL}${pathname}`;
         const absoluteImage = toAbsoluteUrl(ogImage);
 
         if (title) document.title = title;
         if (description) setMeta("name", "description", description);
+        setMeta("name", "robots", isHome ? INDEX_ROBOTS : NOINDEX_ROBOTS);
         setCanonical(canonicalUrl);
-        setMeta("property", "og:url", canonicalUrl);
+        setMeta("property", "og:url", isHome ? HOME_URL : canonicalUrl);
         setMeta("property", "og:title", title);
         setMeta("property", "og:description", description);
         setMeta("property", "og:image", absoluteImage);

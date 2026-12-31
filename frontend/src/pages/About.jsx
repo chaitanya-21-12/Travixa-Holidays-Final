@@ -54,7 +54,6 @@ export default function About() {
                                     <img
                                         src={jodhpurAboutImg}
                                         alt="The blue lanes of Jodhpur below Mehrangarh"
-                                        alt="The blue lanes of Jodhpur below Mehrangarh"
                                         loading="lazy"
                                         className="h-[460px] w-full object-cover sm:h-[560px]"
                                     />

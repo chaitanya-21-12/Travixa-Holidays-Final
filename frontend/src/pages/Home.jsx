@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useScroll, useTransform, motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ChevronDown, MapPin } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "../components/ui/accordion";
 import PackageCard from "../components/PackageCard";
 import Marquee from "../components/Marquee";
 import InquiryModal from "../components/InquiryModal";
@@ -76,6 +77,9 @@ function Hero() {
                 </motion.div>
                 <h1 className="mx-auto mt-6 max-w-5xl font-display text-6xl font-light leading-[1.02] tracking-tight text-cream sm:text-8xl lg:text-9xl" data-testid="home-hero-title">
                     <MaskedLine delay={0.3}>Royal <em className="text-brass">Rajasthan</em></MaskedLine>
+                    <MaskedLine delay={0.45} className="mt-4 font-sans text-sm font-normal tracking-[0.06em] text-cream/85 sm:text-base lg:text-lg">
+                        by <strong className="font-semibold text-cream">Travixa Holidays</strong> — Custom Tours &amp; Car Rentals
+                    </MaskedLine>
                 </h1>
                 <motion.div
                     initial={{ opacity: 0, y: 24 }}
@@ -175,7 +179,6 @@ function Inside() {
                             <img
                                 src={udaipurLakeImg}
                                 alt="Lake Pichola and the City Palace at Udaipur"
-                                alt="Lake Pichola and the City Palace at Udaipur"
                                 loading="lazy"
                                 className="h-[420px] w-full object-cover sm:h-[520px]"
                             />
@@ -183,7 +186,6 @@ function Inside() {
                         <div className="absolute -bottom-8 -left-8 hidden w-44 overflow-hidden rounded-2xl border border-brass/30 shadow-2xl sm:block">
                             <img
                                 src={jaisalmerHeroImg}
-                                alt="The golden fort of Jaisalmer"
                                 alt="The golden fort of Jaisalmer"
                                 loading="lazy"
                                 className="h-56 w-full object-cover"
@@ -193,13 +195,14 @@ function Inside() {
                 </Reveal>
                 <div className="order-1 lg:order-2 lg:col-span-7 lg:pl-6">
                     <Reveal>
-                        <ChapterEyebrow chapter="Chapter 02" label="Why Travixa" />
+                        <ChapterEyebrow chapter="Chapter 02" label="Why Travixa Holidays" />
                         <h2 className="mt-4 max-w-lg font-display text-3xl font-light leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
                             Rajasthan, <em className="text-brass">edited</em> with care.
                         </h2>
                         <p className="mt-5 max-w-md text-sm leading-relaxed text-pine sm:text-base">
-                            We do one state, and we do it properly. Every route is driven, every
-                            stay is slept in, every operator is verified — before your dates ever are.
+                            At Travixa Holidays (travixaholidays.in), we do one state and we do
+                            it properly. Every route is driven, every stay is slept in, every
+                            operator is verified — before your dates ever are.
                         </p>
                     </Reveal>
                     <div className="mt-10">
@@ -329,7 +332,6 @@ function Spotlight() {
                 style={{ y }}
                 src={jaisalmerHeroImg}
                 alt="The golden fort of Jaisalmer above the desert"
-                alt="The golden fort of Jaisalmer above the desert"
                 loading="lazy"
                 className="absolute -top-[12%] left-0 h-[124%] w-full object-cover"
             />
@@ -341,6 +343,54 @@ function Spotlight() {
                         "Rajasthan is not a place you see. It's a story that slowly reads you back."
                     </p>
                 </Reveal>
+            </div>
+        </section>
+    );
+}
+
+const HOME_FAQS = [
+    {
+        q: "What makes Travixa Holidays different from other Rajasthan travel agencies?",
+        a: "Travixa Holidays (www.travixaholidays.in, based in Jaipur) focuses exclusively on Rajasthan across 15 curated destinations — Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, Pushkar, Bikaner, Mount Abu, and more — planning every custom route personally instead of selling canned itineraries.",
+    },
+    {
+        q: "How do I plan a custom Rajasthan trip with Travixa Holidays?",
+        a: "Message Travixa Holidays directly on WhatsApp at +91 70230 99004 or +91 90247 72664, or use the Trip Planner on our landing page. Our operations team confirms drive times, suggests nights per stop, and prepares an honest, customised quote.",
+    },
+    {
+        q: "Does Travixa Holidays provide chauffeur-driven car rentals in Rajasthan?",
+        a: "Yes. Travixa Holidays offers verified chauffeur-driven Hatchbacks, Sedans, SUVs, Innova Crysta, Tempo Travellers, and Luxury SUVs for airport transfers, city sightseeing, and multi-city Rajasthan tours on clear per-km pricing.",
+    },
+    {
+        q: "Where is Travixa Holidays located and what is the official website?",
+        a: "Travixa Holidays (also searched as Travixxa Holidays) operates from 61, Jai Dadi Nagar Vistar, Kalwar Road, Jaipur 302012, Rajasthan. Our official website is https://www.travixaholidays.in/ and email is travel@travixaholidays.in.",
+    },
+];
+
+function HomeFaq() {
+    return (
+        <section className="border-t border-forest/10 bg-sand py-16 sm:py-24" data-testid="home-faq-section">
+            <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-12">
+                <Reveal>
+                    <ChapterEyebrow chapter="Chapter 05" label="Travixa Holidays · FAQ" />
+                    <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-forest sm:text-4xl">
+                        Questions before you <em className="text-brass">set off</em>
+                    </h2>
+                </Reveal>
+                <div className="mt-10 rounded-[1.8rem] border border-forest/10 bg-cream px-6 py-2 sm:px-8">
+                    <Accordion type="single" collapsible>
+                        {HOME_FAQS.map((item, i) => (
+                            <AccordionItem key={i} value={`home-faq-${i}`} className="border-forest/10">
+                                <AccordionTrigger className="py-5 text-left font-display text-lg font-normal text-forest hover:no-underline hover:text-brass sm:text-xl">
+                                    {item.q}
+                                </AccordionTrigger>
+                                <AccordionContent className="pb-5 text-sm leading-relaxed text-pine">
+                                    {item.a}
+                                </AccordionContent>
+                            </AccordionItem>
+                        ))}
+                    </Accordion>
+                </div>
             </div>
         </section>
     );
@@ -394,8 +444,8 @@ export default function Home() {
     return (
         <>
             <Seo
-                title="Travixa Holidays — Bespoke Rajasthan Tours & Custom Trips"
-                description="Forts, dunes, tigers & painted havelis across 15 Rajasthan destinations. Custom trips for families, couples & small groups, planned on WhatsApp."
+                title="Travixa Holidays — Rajasthan Tours & Car Rentals"
+                description="Travixa Holidays (Jaipur) — bespoke Rajasthan tours, custom circuits & chauffeur-driven car rentals across 15 destinations. Plan your trip on WhatsApp."
                 ogImage={jaisalmerHeroImg}
             />
             <Hero />
@@ -405,6 +455,7 @@ export default function Home() {
             <DestinationBento />
             <CircuitSection />
             <Spotlight />
+            <HomeFaq />
             <CtaBand />
         </>
     );
