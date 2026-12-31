@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Instagram, Mail, MapPin } from "lucide-react";
 import Logo from "./Logo";
 import { WhatsAppIcon } from "./Icons";
-import { BRAND, GOOGLE_FORM_URL, waLink } from "../lib/site";
+import { BRAND, GOOGLE_FORM_URL, SECONDARY_WHATSAPP_NUMBER, waLink } from "../lib/site";
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -64,6 +64,16 @@ export default function Footer() {
                             >
                                 <WhatsAppIcon className="h-4 w-4 text-brass" />
                                 {BRAND.phoneDisplay}
+                            </a>
+                            <a
+                                href={waLink("Hello Travixa Holidays!", SECONDARY_WHATSAPP_NUMBER)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-testid="footer-whatsapp-secondary-link"
+                                className="flex items-center gap-2.5 transition-colors hover:text-brass"
+                            >
+                                <WhatsAppIcon className="h-4 w-4 text-brass" />
+                                {BRAND.secondaryPhoneDisplay}
                             </a>
                             <a
                                 href={`mailto:${BRAND.email}`}
