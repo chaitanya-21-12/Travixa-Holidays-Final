@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Instagram, Mail, MapPin } from "lucide-react";
 import Logo from "./Logo";
 import { WhatsAppIcon } from "./Icons";
-import { BRAND, GOOGLE_FORM_URL, SECONDARY_WHATSAPP_NUMBER, waLink } from "../lib/site";
+import { BRAND, SECONDARY_WHATSAPP_NUMBER, waLink } from "../lib/site";
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -48,7 +48,6 @@ export default function Footer() {
                             <li><Link to="/packages?tag=Heritage" data-testid="footer-domestic-link" className="transition-colors hover:text-brass">Heritage</Link></li>
                             <li><Link to="/packages?tag=Desert" data-testid="footer-international-link" className="transition-colors hover:text-brass">Desert</Link></li>
                             <li><Link to="/packages?tag=Wildlife" data-testid="footer-wildlife-link" className="transition-colors hover:text-brass">Wildlife</Link></li>
-                            <li><a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" data-testid="footer-google-form-link" className="transition-colors hover:text-brass">Enquiry Form</a></li>
                         </ul>
                     </div>
 

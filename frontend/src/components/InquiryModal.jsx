@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "./ui/dialog";
 import EnquiryForm from "./EnquiryForm";
-import { GOOGLE_FORM_URL } from "../lib/site";
 
 export default function InquiryModal({ open, onClose, pkg }) {
     useEffect(() => {
@@ -29,19 +28,6 @@ export default function InquiryModal({ open, onClose, pkg }) {
 
                 <div className="mt-5">
                     <EnquiryForm pkg={pkg} onDone={onClose} submitTestid="modal-whatsapp-submit-btn" />
-                </div>
-
-                <div className="mt-6 border-t border-forest/10 pt-5 text-center">
-                    <p className="text-xs text-pine">Prefer a form instead?</p>
-                    <a
-                        href={GOOGLE_FORM_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        data-testid="google-form-open-modal-btn"
-                        className="mt-2 inline-flex items-center justify-center rounded-full border border-forest/15 px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-forest transition-colors hover:border-brass hover:text-brass"
-                    >
-                        Open Google Form
-                    </a>
                 </div>
             </DialogContent>
         </Dialog>

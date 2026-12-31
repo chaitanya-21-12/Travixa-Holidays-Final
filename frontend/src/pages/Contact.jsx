@@ -6,7 +6,7 @@ import InquiryModal from "../components/InquiryModal";
 import Seo from "../components/Seo";
 import { Reveal } from "../components/Reveal";
 import { WhatsAppIcon } from "../components/Icons";
-import { BRAND, GOOGLE_FORM_URL, waLink } from "../lib/site";
+import { BRAND, waLink } from "../lib/site";
 
 const FAQS = [
     {

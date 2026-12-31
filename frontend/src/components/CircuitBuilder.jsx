@@ -154,7 +154,7 @@ export default function CircuitBuilder({ destinations, selected, onToggle }) {
         ]
             .filter(Boolean)
             .join("\n");
-        window.open(waLink(lines), "_blank");
+        window.open(waLink(lines), "_blank", "noopener,noreferrer");
         toast.success("Opening WhatsApp with your trip plan");
         setSending(false);
     };

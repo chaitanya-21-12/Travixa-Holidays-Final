@@ -14,6 +14,4 @@ export const SECONDARY_WHATSAPP_NUMBER = "919024772664";
 export const waLink = (text, number = WHATSAPP_NUMBER) =>
     `https://wa.me/${number}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
 
-export const GOOGLE_FORM_URL = "https://forms.google.com/placeholder-travixa-inquiry";
-
 export const inr = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
