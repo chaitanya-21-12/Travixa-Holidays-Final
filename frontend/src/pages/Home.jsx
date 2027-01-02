@@ -355,7 +355,7 @@ const HOME_FAQS = [
     },
     {
         q: "How do I plan a custom Rajasthan trip with Travixa Holidays?",
-        a: "Message Travixa Holidays directly on WhatsApp at +91 70230 99004 or +91 90247 72664, or use the Trip Planner on our landing page. Our operations team confirms drive times, suggests nights per stop, and prepares an honest, customised quote.",
+        a: "Message Travixa Holidays directly on WhatsApp at +91 70230 99004, or use the Trip Planner on our landing page. Our operations team confirms drive times, suggests nights per stop, and prepares an honest, customised quote.",
     },
     {
         q: "Does Travixa Holidays provide chauffeur-driven car rentals in Rajasthan?",

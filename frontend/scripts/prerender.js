@@ -37,7 +37,7 @@ const FAQS = [
     ],
     [
         "How do I plan a custom Rajasthan trip with Travixa Holidays?",
-        "Message Travixa Holidays directly on WhatsApp at +91 70230 99004 or +91 90247 72664, or use the Trip Planner on our landing page. Our operations team confirms drive times, suggests nights per stop, and prepares an honest, customised quote.",
+        "Message Travixa Holidays directly on WhatsApp at +91 70230 99004, or use the Trip Planner on our landing page. Our operations team confirms drive times, suggests nights per stop, and prepares an honest, customised quote.",
     ],
     [
         "Does Travixa Holidays provide chauffeur-driven car rentals in Rajasthan?",
@@ -106,7 +106,7 @@ function buildPrerenderMarkup() {
     </section>
   </main>
   <footer class="mx-auto max-w-6xl border-t border-cream/15 px-6 py-8 text-xs text-cream/80">
-    <p>Travixa Holidays · Official Site: https://www.travixaholidays.in/ · WhatsApp: +91 70230 99004 / +91 90247 72664 · Email: travel@travixaholidays.in · 61, Jai Dadi Nagar Vistar, Kalwar Road, Jaipur 302012, Rajasthan</p>
+    <p>Travixa Holidays · Official Site: https://www.travixaholidays.in/ · WhatsApp: +91 70230 99004 · Email: travel@travixaholidays.in · 61, Jai Dadi Nagar Vistar, Kalwar Road, Jaipur 302012, Rajasthan</p>
   </footer>
 </div>`.trim();
 }
